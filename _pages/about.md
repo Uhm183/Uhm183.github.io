@@ -3,16 +3,16 @@ layout: about
 title: 홈
 permalink: /
 # [수정] 이름 아래에 표시되는 한 줄 (소속 / 직위)
-subtitle: "[대학교 이름] [학과 이름] 교수 · [연구실 이름] 책임교수"
+subtitle: "연세대학교 의과대학 의생명과학부 교수"
 
 profile:
   align: right
   image: prof_pic.jpg # [수정] assets/img/prof_pic.jpg 파일을 교수님 사진으로 바꾸세요 (같은 파일 이름으로 덮어쓰기)
   image_circular: false # true 로 바꾸면 사진이 동그랗게 잘립니다
   more_info: >
-    <p>[연구실 호수, 예: 공학관 000호]</p>
-    <p>[대학교 주소]</p>
-    <p>[이메일 주소]</p>
+    <p>에비슨의생명연구센터(ABMRC) 205호</p>
+    <p>서울특별시 서대문구 연세로 50-1 (03722)</p>
+    <p>연세대학교 의과대학</p>
 
 selected_papers: true # 논문 중 selected={true} 로 표시된 것만 홈에 보여줍니다
 social: true # 아래쪽에 이메일·Google Scholar 아이콘 표시 (_data/socials.yml 에서 수정)
@@ -26,12 +26,14 @@ latest_posts:
   enabled: false
 ---
 
-<!-- [수정] 아래 문단을 교수님/연구실 소개로 바꿔 주세요. 지금은 예시 문장입니다. -->
+<!-- 출처: 연세대학교 의과대학 교수진 프로필, 언론 보도(의협신문 2019, 전자신문 2024, 뉴시스 2026). 내용 확인 후 자유롭게 고쳐 주세요. -->
 
-**[예시 문장입니다]** 남기택 교수 연구실에 오신 것을 환영합니다. 저희 연구실은 **[연구 분야 1]**, **[연구 분야 2]**, **[연구 분야 3]** 을 중심으로 연구하고 있습니다.
+남기택 교수 연구실에 오신 것을 환영합니다. 저희 연구실은 연세대학교 의과대학 의생명과학부에 있으며, **위장관 줄기세포와 암의 기원**, **위암 전암병변(화생)의 형성 과정**, **오가노이드·무균마우스를 이용한 질환 모델**을 중심으로 연구하고 있습니다.
 
-여기에 연구실의 목표와 비전, 교수님의 간단한 약력(학위, 경력 등)을 2~3 문단으로 적어 주세요.
+남기택 교수는 서울대학교 수의과대학에서 학사(1991), 수의병리학 석사(1993), 실험동물병리학 박사(2003) 학위를 받았습니다. 식품의약품안전처 국립독성과학원 보건연구관(1999–2009)을 거쳐 미국 밴더빌트 대학교(Vanderbilt University)에서 박사후연구원, 연구조교수, 조교수(2005–2013)로 일했고, 2013년부터 연세대학교 의과대학에 재직하고 있습니다.
 
-_Welcome to the [Lab Name] led by Prof. Gi-taek Nam at [University]. (영문 소개는 선택 사항입니다.)_
+주요 연구 성과로 위암 기원세포 규명과 위장관 줄기세포·암의 연관성 연구가 있으며, 2019년 제1회 동화학술상 학술대상을 받았습니다.
 
-> 🎓 **학생 모집:** 대학원생(석사·박사) 및 학부연구생을 모집하고 있습니다. 관심 있는 분은 [연락처]({{ '/contact/' | relative_url }}) 페이지를 참고해 주세요.
+_Welcome to the laboratory of Prof. Ki Taek Nam, Department of Biomedical Sciences, Yonsei University College of Medicine. We study gastrointestinal stem cells, the cellular origins of gastric precancerous lesions, and disease models using organoids and germ-free mice._
+
+> 🎓 **학생 모집:** 연구실에 관심 있는 분은 [연락처]({{ '/contact/' | relative_url }}) 페이지를 참고해 주세요.

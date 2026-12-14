@@ -2,19 +2,19 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: "남기택 연구실 (OOO Lab)" # [수정] 사이트 제목. 예: 〇〇 연구실 (the website title (if blank, full name will be used instead)
+title: "남기택 연구실 (Ki Taek Nam Lab)" # 사이트 제목 (the website title (if blank, full name will be used instead)
 first_name: 남기택
 middle_name:
 last_name:
 contact_note: >
   연구실 관련 문의는 이메일로 연락 주세요. (Please contact us by email.)
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  남기택 교수 연구실 홈페이지입니다. [수정] 연구실 한 줄 소개를 적어 주세요.
+  연세대학교 의과대학 의생명과학부 남기택 교수 연구실입니다. 위장관 줄기세포, 위암 전암병변, 오가노이드와 무균마우스 모델을 연구합니다.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 
-keywords: 연구실, lab, research # add your own keywords or leave empty
+keywords: 남기택, Ki Taek Nam, 연세대학교 의과대학, 의생명과학부, 위장관 줄기세포, 오가노이드, 무균마우스 # add your own keywords or leave empty
 lang: ko # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🔬 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -345,7 +345,7 @@ display_categories: []
 
 scholar:
   last_name: [Nam, 남] # 논문 목록에서 교수님 이름을 굵게 표시하는 데 사용
-  first_name: [Gi-taek, G., G.-T., 기택]
+  first_name: [Ki Taek, K. T., K.T., KT, Ki-Taek, 기택]
 
   style: apa
   locale: en

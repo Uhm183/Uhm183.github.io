@@ -1,6 +1,6 @@
 # 홈 화면 아래쪽에 표시되는 아이콘 링크입니다.
 # 쓰지 않는 항목은 줄 맨 앞에 # 을 붙이면 숨겨집니다.
-email: lab@example.com # [수정] 실제 이메일 주소
+# email: you@yonsei.ac.kr # [수정] 실제 이메일 주소를 적고 맨 앞 "# " 를 지우세요
 # scholar_userid: XXXXXXXXXXXX # [수정] Google Scholar 프로필 주소의 user= 뒤에 있는 값 (예: qc6CJjYAAAAJ)
 # orcid_id: 0000-0000-0000-0000 # ORCID 가 있다면 입력
 # github_username: # GitHub 아이디 (선택)

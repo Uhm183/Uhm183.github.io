@@ -5,43 +5,21 @@
 # - 들여쓰기(앞쪽 띄어쓰기)를 위 사람과 똑같이 맞춰야 합니다.
 # - 사진은 assets/img/members/ 폴더에 올리고, photo: 에 파일 이름을 적으세요.
 #   (교수님 사진은 assets/img/prof_pic.jpg 를 그대로 씁니다. 사진이 없으면 photo: 줄을 지우면 회색 기본 그림이 나옵니다.)
-# - 아래는 모두 예시(가짜) 정보입니다. 실제 정보로 바꿔 주세요.
+# - 구성원 명단은 인터넷에서 확인되지 않아 비워 두었습니다. 위 방법으로 추가해 주세요.
 # =====================================================================
 
 - group: 지도교수 (Principal Investigator)
   people:
     - name: 남기택
-      name_en: Gi-taek Nam
-      position: 교수 (Professor)
-      research: "[연구 분야]"
-      email: "[이메일 주소]"
+      name_en: Ki Taek Nam
+      position: 교수 (Professor), 연세대학교 의과대학 의생명과학부
+      research: 위장관 줄기세포, 위암 전암병변, 오가노이드, 무균마우스 모델
       photo: prof_pic.jpg
 
-- group: 박사과정 (Ph.D. Students)
-  people:
-    - name: 홍길동 (예시)
-      name_en: Gildong Hong
-      position: 박사과정 (20XX–)
-      research: "[관심 연구 분야]"
-      email: student1@example.com
-      photo: members/placeholder.png
-
-- group: 석사과정 (M.S. Students)
-  people:
-    - name: 김철수 (예시)
-      name_en: Cheolsu Kim
-      position: 석사과정 (20XX–)
-      research: "[관심 연구 분야]"
-    - name: 이영희 (예시)
-      name_en: Younghee Lee
-      position: 석사과정 (20XX–)
-      research: "[관심 연구 분야]"
-
-- group: 학부연구생 (Undergraduate Researchers)
-  people:
-    - name: 박민수 (예시)
-      position: 학부연구생
+- group: 연구원 및 대학원생 (Researchers & Students)
+  empty_text: 구성원 정보를 준비 중입니다.
+  people: []
 
 - group: 졸업생 (Alumni)
-  empty_text: 아직 등록된 졸업생이 없습니다.
+  empty_text: 구성원 정보를 준비 중입니다.
   people: []
