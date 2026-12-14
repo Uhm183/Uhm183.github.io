@@ -188,5 +188,8 @@ body.lab-site .post article table { width: 100%; margin: 1rem 0; font-size: .95r
 body.lab-site .post article table th { background: var(--lab-primary); color: #fff; font-weight: 500; padding: .55rem .8rem; }
 body.lab-site .post article table td { padding: .55rem .8rem; border-bottom: 1px solid var(--global-divider-color); vertical-align: top; }
 body.lab-site .post article table td:first-child { white-space: nowrap; color: var(--lab-accent); font-weight: 700; }
-.lab-sources, .lab-pub-note { font-size: .85rem; color: var(--global-text-color-light); }
+.lab-sources { font-size: .85rem; color: var(--global-text-color-light); }
 .lab-pub-summary { font-size: 1.05rem; }
+
+/* 논문 배지: 긴 학술지 이름 줄바꿈 */
+body.lab-site .publications abbr.badge { white-space: normal; line-height: 1.25; padding: .25rem .4rem; overflow: visible; text-overflow: clip; }
