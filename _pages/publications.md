@@ -1,5 +1,6 @@
 ---
 layout: page
+banner_en: Publications
 permalink: /publications/
 title: 논문
 description: 연구실 논문 목록 (Publications). 최신순으로 정렬됩니다.

@@ -1,0 +1,25 @@
+{%- comment -%}
+  배너(상단 큰 그림 영역). 문구와 배경 그림은 _config.yml 의 lab: 항목에서 바꿉니다.
+{%- endcomment -%}
+{% assign banner_img = site.lab.banner_image | default: 'assets/img/banner.svg' | prepend: '/' | relative_url %}
+{% if page.permalink == '/' %}
+  <section class="lab-hero" style="background-image: linear-gradient(120deg, rgba(8,27,61,.92) 0%, rgba(14,58,120,.78) 55%, rgba(15,110,140,.55) 100%), url('{{ banner_img }}');">
+    <div class="container lab-hero-inner">
+      <p class="lab-hero-kicker">{{ site.lab.kicker }}</p>
+      <h1 class="lab-hero-title">{{ site.lab.name_ko }}</h1>
+      <p class="lab-hero-en">{{ site.lab.name_en }}</p>
+      <p class="lab-hero-tagline">{{ site.lab.tagline }}</p>
+      <div class="lab-hero-buttons">
+        <a class="lab-btn lab-btn-solid" href="{{ '/research/' | relative_url }}">연구 분야 보기</a>
+        <a class="lab-btn lab-btn-ghost" href="{{ '/publications/' | relative_url }}">논문 보기</a>
+      </div>
+    </div>
+  </section>
+{% else %}
+  <section class="lab-banner" style="background-image: linear-gradient(120deg, rgba(8,27,61,.93) 0%, rgba(14,58,120,.82) 60%, rgba(15,110,140,.6) 100%), url('{{ banner_img }}');">
+    <div class="container">
+      <h1 class="lab-banner-title">{{ page.title }}</h1>
+      {% if page.banner_en %}<p class="lab-banner-en">{{ page.banner_en }}</p>{% endif %}
+    </div>
+  </section>
+{% endif %}

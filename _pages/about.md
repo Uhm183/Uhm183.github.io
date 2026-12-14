@@ -36,4 +36,10 @@ latest_posts:
 
 _Welcome to the laboratory of Prof. Ki Taek Nam, Department of Biomedical Sciences, Yonsei University College of Medicine. We study gastrointestinal stem cells, the cellular origins of gastric precancerous lesions, and disease models using organoids and germ-free mice._
 
+<div class="lab-cards">
+  <a class="lab-card" href="{{ '/research/' | relative_url }}"><div class="lab-card-num">01</div><div class="lab-card-title">위장관 줄기세포와 암의 기원</div><div class="lab-card-text">위암 기원세포와 전암병변이 생기는 과정을 추적합니다.</div></a>
+  <a class="lab-card" href="{{ '/research/' | relative_url }}"><div class="lab-card-num">02</div><div class="lab-card-title">미생물과 무균마우스 모델</div><div class="lab-card-text">사람의 위 미생물 환경을 재현한 동물모델을 연구합니다.</div></a>
+  <a class="lab-card" href="{{ '/research/' | relative_url }}"><div class="lab-card-num">03</div><div class="lab-card-title">오가노이드와 질환 연구</div><div class="lab-card-text">오가노이드로 간·신장 질환의 기전을 밝힙니다.</div></a>
+</div>
+
 > 🎓 **학생 모집:** 연구실에 관심 있는 분은 [연락처]({{ '/contact/' | relative_url }}) 페이지를 참고해 주세요.

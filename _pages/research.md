@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 연구
+banner_en: Research
 permalink: /research/
 description: 연구실의 주요 연구 분야를 소개합니다. (Research)
 nav: true

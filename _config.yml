@@ -4,6 +4,20 @@
 
 title: "남기택 연구실 (Ki Taek Nam Lab)" # 사이트 제목 (the website title (if blank, full name will be used instead)
 first_name: 남기택
+# ---------------------------------------------------------------------
+# 디자인 문구 (첫 화면 큰 배너, 맨 아래 정보)
+# banner_image: 배너 배경 사진을 바꾸려면 assets/img/ 에 사진을 올리고 파일 이름을 적으세요 (예: assets/img/lab_photo.jpg)
+# email: 실제 이메일을 적으면 맨 아래에 표시됩니다
+# ---------------------------------------------------------------------
+lab:
+  name_ko: 남기택 연구실
+  name_en: Ki Taek Nam Lab
+  kicker: Yonsei University College of Medicine · Department of Biomedical Sciences
+  tagline: 위장관 줄기세포에서 암의 기원까지, 오가노이드와 무균마우스 모델로 질병을 이해합니다.
+  affiliation: 연세대학교 의과대학 의생명과학부
+  address: (03722) 서울특별시 서대문구 연세로 50-1, 에비슨의생명연구센터(ABMRC) 205호
+  banner_image: assets/img/banner.svg
+  email:
 middle_name:
 last_name:
 contact_note: >
@@ -96,7 +110,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true

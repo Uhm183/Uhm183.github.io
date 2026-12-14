@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 소식
+banner_en: News
 permalink: /news/
 description: 연구실 소식 (News)
 nav: true

@@ -1,0 +1,24 @@
+<footer class="lab-footer" role="contentinfo">
+  <div class="container">
+    <div class="lab-footer-grid">
+      <div>
+        <div class="lab-footer-name">{{ site.lab.name_ko }}</div>
+        <div class="lab-footer-sub">{{ site.lab.name_en }}</div>
+        <div class="lab-footer-sub">{{ site.lab.affiliation }}</div>
+      </div>
+      <div>
+        <div class="lab-footer-head">Contact</div>
+        <div>{{ site.lab.address }}</div>
+        {% if site.lab.email %}<div><a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a></div>{% endif %}
+      </div>
+      <div>
+        <div class="lab-footer-head">Menu</div>
+        <div class="lab-footer-links">
+          {% assign nav_pages = site.pages | where: 'nav', true | sort: 'nav_order' %}
+          {% for p in nav_pages %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endfor %}
+        </div>
+      </div>
+    </div>
+    <div class="lab-footer-copy">&copy; {{ site.time | date: '%Y' }} {{ site.lab.name_ko }}. All rights reserved.</div>
+  </div>
+</footer>

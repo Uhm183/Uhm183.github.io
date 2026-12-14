@@ -1,0 +1,178 @@
+/* =====================================================================
+   연구실 사이트 디자인 (색·글꼴·배너·카드)
+   대표 색을 바꾸려면 아래 --lab-primary 값을 바꾸세요.
+   ===================================================================== */
+:root {
+  --lab-primary: #0e3a78;      /* 대표 색 (남색) */
+  --lab-primary-dark: #081b3d;
+  --lab-accent: #19a3c2;       /* 강조 색 (청록) */
+  --global-theme-color: #0e3a78;
+  --global-hover-color: #19a3c2;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #5cc8e0;
+  --global-hover-color: #8fdcec;
+}
+
+body.lab-site,
+body.lab-site .navbar,
+body.lab-site h1, body.lab-site h2, body.lab-site h3, body.lab-site h4 {
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+body.lab-site { letter-spacing: -0.01em; }
+body.lab-site.fixed-top-nav { padding-top: 64px; }
+
+/* ---------- 상단 메뉴 ---------- */
+body.lab-site #navbar {
+  background: var(--lab-primary-dark) !important;
+  border-bottom: 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+  min-height: 64px;
+}
+body.lab-site #navbar .navbar-brand.title {
+  color: #fff !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+}
+body.lab-site #navbar .nav-link,
+body.lab-site #navbar .nav-item button,
+body.lab-site #navbar .navbar-toggler,
+body.lab-site #navbar i,
+body.lab-site #navbar svg { color: rgba(255, 255, 255, 0.88) !important; }
+body.lab-site #navbar .nav-link { font-weight: 500; padding-left: 0.9rem !important; padding-right: 0.9rem !important; }
+body.lab-site #navbar .nav-item.active .nav-link,
+body.lab-site #navbar .nav-link:hover { color: #fff !important; box-shadow: inset 0 -3px 0 var(--lab-accent); }
+body.lab-site #navbar .navbar-toggler .icon-bar { background-color: #fff !important; }
+body.lab-site #navbar .navbar-collapse.show,
+body.lab-site #navbar .navbar-collapse.collapsing { background: var(--lab-primary-dark); }
+
+/* ---------- 첫 화면 큰 배너 ---------- */
+.lab-hero, .lab-banner {
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.lab-hero { padding: 7rem 0 6rem; }
+
+.lab-hero-kicker {
+  text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.8rem;
+  color: #9be3f0; font-weight: 500; margin-bottom: 1rem;
+}
+.lab-hero-title { font-size: 3.4rem; font-weight: 900; margin: 0; line-height: 1.15; color: #fff; }
+.lab-hero-en { font-size: 1.5rem; font-weight: 300; margin: 0.4rem 0 1.4rem; color: rgba(255,255,255,0.85); }
+.lab-hero-tagline { font-size: 1.15rem; max-width: 640px; line-height: 1.7; color: rgba(255,255,255,0.92); }
+.lab-hero-buttons { margin-top: 2rem; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+.lab-btn {
+  display: inline-block; padding: 0.75rem 1.6rem; border-radius: 999px;
+  font-weight: 700; font-size: 0.95rem; text-decoration: none !important; transition: all .2s;
+}
+.lab-btn-solid { background: var(--lab-accent); color: #fff !important; }
+.lab-btn-solid:hover { background: #fff; color: var(--lab-primary) !important; }
+.lab-btn-ghost { border: 2px solid rgba(255,255,255,0.8); color: #fff !important; }
+.lab-btn-ghost:hover { background: rgba(255,255,255,0.15); }
+
+/* 다른 페이지 상단 띠 배너 */
+.lab-banner { padding: 3.6rem 0 3.2rem; }
+.lab-banner-title { font-size: 2.4rem; font-weight: 900; color: #fff; margin: 0; }
+.lab-banner-en {
+  margin: 0.3rem 0 0; color: #9be3f0; text-transform: uppercase;
+  letter-spacing: 0.18em; font-size: 0.85rem; font-weight: 500;
+}
+.lab-hidden-header .post-title { display: none; }
+.lab-hidden-header { border-bottom: 0 !important; margin-bottom: 0.5rem !important; }
+.lab-hidden-header .post-description { color: var(--global-text-color-light); }
+
+/* ---------- 본문 ---------- */
+body.lab-site .post article h2 {
+  font-weight: 700; margin-top: 2.2rem; padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--global-divider-color); position: relative;
+}
+body.lab-site .post article h2::after {
+  content: ""; position: absolute; left: 0; bottom: -2px; width: 56px; height: 2px;
+  background: var(--lab-accent);
+}
+.lab-section-title a { color: inherit !important; }
+.lab-en {
+  font-size: 0.8rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--lab-accent); margin-left: 0.4rem;
+}
+body.lab-site blockquote {
+  border-left: 4px solid var(--lab-accent);
+  background: rgba(25, 163, 194, 0.07);
+  border-radius: 0 10px 10px 0;
+}
+body.lab-site .profile img { border-radius: 14px; box-shadow: 0 10px 30px rgba(8, 27, 61, 0.18); }
+body.lab-site .profile .more-info { font-family: inherit; color: var(--global-text-color-light); font-size: 0.9rem; }
+
+/* 홈: 연구 분야 카드 */
+.lab-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; margin: 2rem 0; }
+.lab-card {
+  display: block; padding: 1.5rem; border-radius: 14px; text-decoration: none !important;
+  background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color);
+  box-shadow: 0 4px 18px rgba(8, 27, 61, 0.06); transition: transform .2s, box-shadow .2s;
+  color: var(--global-text-color) !important;
+}
+.lab-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(8, 27, 61, 0.14); }
+.lab-card-num { font-size: 0.85rem; font-weight: 900; color: var(--lab-accent); letter-spacing: 0.1em; }
+.lab-card-title { font-size: 1.1rem; font-weight: 700; margin: 0.4rem 0; }
+.lab-card-text { font-size: 0.92rem; color: var(--global-text-color-light); line-height: 1.6; }
+
+/* ---------- 구성원 ---------- */
+.lab-group-title {
+  font-weight: 700 !important; margin-top: 2.6rem !important;
+}
+.lab-people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.5rem; margin: 1.5rem 0; }
+.lab-person-card {
+  text-align: center; padding: 1.8rem 1.2rem 1.5rem; border-radius: 16px;
+  background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color);
+  box-shadow: 0 4px 18px rgba(8, 27, 61, 0.06); transition: transform .2s, box-shadow .2s;
+}
+.lab-person-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(8, 27, 61, 0.14); }
+.lab-person-photo img {
+  width: 140px; height: 140px; object-fit: cover; border-radius: 50%;
+  border: 4px solid #fff; box-shadow: 0 0 0 3px var(--lab-accent);
+}
+.lab-person-name { font-size: 1.15rem; font-weight: 700; margin-top: 1rem; }
+.lab-person-en { font-size: 0.85rem; color: var(--global-text-color-light); }
+.lab-person-pos { font-size: 0.9rem; color: var(--lab-accent); font-weight: 500; margin-top: 0.4rem; }
+.lab-person-research { font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.4rem; line-height: 1.5; }
+.lab-person-email { font-size: 0.85rem; margin-top: 0.4rem; }
+/* 지도교수처럼 한 명뿐인 그룹은 가로로 크게 */
+.lab-people-single { grid-template-columns: 1fr; }
+.lab-people-single .lab-person-card { display: flex; align-items: center; gap: 2rem; text-align: left; padding: 2rem; }
+.lab-people-single .lab-person-photo img { width: 180px; height: 180px; }
+.lab-people-single .lab-person-name { font-size: 1.5rem; margin-top: 0; }
+@media (max-width: 576px) {
+  .lab-people-single .lab-person-card { flex-direction: column; text-align: center; }
+  .lab-hero-title { font-size: 2.4rem; }
+  .lab-hero { padding: 4.5rem 0 4rem; }
+}
+.lab-empty { color: var(--global-text-color-light); font-style: italic; }
+
+/* 논문 배지 색 */
+body.lab-site .publications .abbr .badge,
+body.lab-site .publications abbr.badge { background-color: var(--lab-primary) !important; border-radius: 6px; }
+html[data-theme="dark"] body.lab-site .publications abbr.badge { background-color: #1d5fae !important; }
+
+/* ---------- 맨 아래 ---------- */
+.lab-footer { background: var(--lab-primary-dark); color: rgba(255,255,255,0.78); padding: 3rem 0 1.5rem; margin-top: 4rem; font-size: 0.9rem; }
+.lab-footer a { color: rgba(255,255,255,0.9) !important; }
+.lab-footer a:hover { color: #9be3f0 !important; }
+.lab-footer-grid { display: grid; grid-template-columns: 1.3fr 1.5fr 1fr; gap: 2rem; }
+.lab-footer-name { font-size: 1.25rem; font-weight: 900; color: #fff; }
+.lab-footer-sub { margin-top: 0.2rem; }
+.lab-footer-head { color: #9be3f0; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.75rem; font-weight: 700; margin-bottom: 0.6rem; }
+.lab-footer-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
+.lab-footer-copy { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 2rem; padding-top: 1.2rem; font-size: 0.8rem; color: rgba(255,255,255,0.55); }
+@media (max-width: 768px) { .lab-footer-grid { grid-template-columns: 1fr; } }
+
+/* 보정 */
+.lab-cards { clear: both; grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 768px) { .lab-cards { grid-template-columns: 1fr; } }
+.lab-footer, .lab-footer div { color: rgba(255,255,255,0.78) !important; }
+.lab-footer .lab-footer-name { color: #fff !important; }
+.lab-footer .lab-footer-head { color: #9be3f0 !important; }
+.lab-footer .lab-footer-copy { color: rgba(255,255,255,0.55) !important; }
+.lab-hidden-header .post-description { display: none; }
+body.lab-site #navbar #light-toggle, body.lab-site #navbar #search-toggle,
+body.lab-site #navbar .nav-item * { color: rgba(255,255,255,0.88) !important; }

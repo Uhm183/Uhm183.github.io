@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 연락처
+banner_en: Contact
 permalink: /contact/
 description: 찾아오시는 길 및 문의 (Contact)
 nav: true
