@@ -1,0 +1,121 @@
+# 전체 논문 목록 (PubMed 검색 결과 기준: 저자 Nam KT, 소속 Yonsei 또는 Vanderbilt)
+# 대표 논문(_bibliography/papers.bib)에 있는 논문은 여기서 뺐습니다.
+# 새 논문은 맨 위에 같은 형식으로 추가하세요.
+
+- {pmid: "42392362", first: "Han GH", journal: "Mol Cell Proteomics", year: 2026, doi: "10.1016/j.mcpro.2026.101618"}
+- {pmid: "42231765", first: "Xu H", journal: "Angew Chem Int Ed Engl", year: 2026, doi: "10.1002/anie.8302619"}
+- {pmid: "42109605", first: "Kim SY", journal: "Immune Netw", year: 2026, doi: "10.4110/in.2026.26.e16"}
+- {pmid: "41921755", first: "Lee YJ", journal: "Biochem Pharmacol", year: 2026, doi: "10.1016/j.bcp.2026.117941"}
+- {pmid: "41836373", first: "Kim GC", journal: "Front Immunol", year: 2026, doi: "10.3389/fimmu.2026.1762843"}
+- {pmid: "41213460", first: "Hwang JH", journal: "Toxicol Appl Pharmacol", year: 2026, doi: "10.1016/j.taap.2025.117634"}
+- {pmid: "40926282", first: "Kim JY", journal: "Lab Anim Res", year: 2025, doi: "10.1186/s42826-025-00244-8"}
+- {pmid: "40667611", first: "Choi I", journal: "Gut Microbes", year: 2025, doi: "10.1080/19490976.2025.2528428"}
+- {pmid: "40550547", first: "Lee J", journal: "Korean J Helicobacter Up Gastrointest Res", year: 2025, doi: "10.7704/kjhugr.2025.0021"}
+- {pmid: "40444149", first: "Yu BM", journal: "Front Cell Infect Microbiol", year: 2025, doi: "10.3389/fcimb.2025.1572244"}
+- {pmid: "40296122", first: "Park MK", journal: "Cell Commun Signal", year: 2025, doi: "10.1186/s12964-025-02182-3"}
+- {pmid: "40157534", first: "Jeong H", journal: "Cell Mol Gastroenterol Hepatol", year: 2025, doi: "10.1016/j.jcmgh.2025.101511"}
+- {pmid: "39798903", first: "Park S", journal: "Free Radic Biol Med", year: 2025, doi: "10.1016/j.freeradbiomed.2025.01.015"}
+- {pmid: "39226652", first: "Yang M", journal: "Biomaterials", year: 2025, doi: "10.1016/j.biomaterials.2024.122792"}
+- {pmid: "39537718", first: "Lee JH", journal: "Sci Rep", year: 2024, doi: "10.1038/s41598-024-78538-5"}
+- {pmid: "38725670", first: "Kim JA", journal: "Immune Netw", year: 2024, doi: "10.4110/in.2024.24.e7"}
+- {pmid: "38118400", first: "Choi S", journal: "EBioMedicine", year: 2024, doi: "10.1016/j.ebiom.2023.104932"}
+- {pmid: "38143252", first: "Kim J", journal: "Exp Mol Med", year: 2023, doi: "10.1038/s12276-023-01134-6"}
+- {pmid: "38090589", first: "Kim KH", journal: "Front Immunol", year: 2023, doi: "10.3389/fimmu.2023.1341818"}
+- {pmid: "38035074", first: "Kim KH", journal: "Front Immunol", year: 2023, doi: "10.3389/fimmu.2023.1290191"}
+- {pmid: "37944822", first: "Kim DG", journal: "Antiviral Res", year: 2023, doi: "10.1016/j.antiviral.2023.105738"}
+- {pmid: "37907741", first: "Kim J", journal: "Exp Mol Med", year: 2023, doi: "10.1038/s12276-023-01110-0"}
+- {pmid: "37761976", first: "Cho E", journal: "Int J Mol Sci", year: 2023, doi: "10.3390/ijms241813672"}
+- {pmid: "37416931", first: "Kwak MS", journal: "Immune Netw", year: 2023, doi: "10.4110/in.2023.23.e26"}
+- {pmid: "37398575", first: "Uhm C", journal: "Toxicol Res", year: 2023, doi: "10.1007/s43188-023-00185-1"}
+- {pmid: "37365325", first: "Cho E", journal: "Cell Mol Immunol", year: 2023, doi: "10.1038/s41423-023-01056-3"}
+- {pmid: "37207801", first: "Lee Y", journal: "Cell Mol Gastroenterol Hepatol", year: 2023, doi: "10.1016/j.jcmgh.2023.05.002"}
+- {pmid: "37161442", first: "Lee NY", journal: "Lab Anim Res", year: 2023, doi: "10.1186/s42826-023-00157-4"}
+- {pmid: "37101221", first: "Cho YK", journal: "Stem Cell Res Ther", year: 2023, doi: "10.1186/s13287-023-03305-8"}
+- {pmid: "37024046", first: "Lee YJ", journal: "Am J Pathol", year: 2023, doi: "10.1016/j.ajpath.2023.03.008"}
+- {pmid: "36634813", first: "Noh H", journal: "Pulm Pharmacol Ther", year: 2023, doi: "10.1016/j.pupt.2023.102189"}
+- {pmid: "36404440", first: "Lee SD", journal: "Biochim Biophys Acta Mol Basis Dis", year: 2023, doi: "10.1016/j.bbadis.2022.166588"}
+- {pmid: "36383036", first: "Jeong H", journal: "Allergy", year: 2023, doi: "10.1111/all.15582"}
+- {pmid: "36167263", first: "Kim KH", journal: "Cell Mol Gastroenterol Hepatol", year: 2023, doi: "10.1016/j.jcmgh.2022.09.008"}
+- {pmid: "36532025", first: "Kim SH", journal: "Front Immunol", year: 2022, doi: "10.3389/fimmu.2022.1105713"}
+- {pmid: "36457995", first: "Kim SH", journal: "Front Immunol", year: 2022, doi: "10.3389/fimmu.2022.1055811"}
+- {pmid: "36324270", first: "Kim JA", journal: "Mol Cells", year: 2022, doi: "10.14348/molcells.2022.0089"}
+- {pmid: "36227691", first: "Choi KM", journal: "J Clin Invest", year: 2022, doi: "10.1172/JCI157302"}
+- {pmid: "36222118", first: "Jeong H", journal: "Dis Model Mech", year: 2022, doi: "10.1242/dmm.049632"}
+- {pmid: "36009398", first: "Seo DH", journal: "Biomedicines", year: 2022, doi: "10.3390/biomedicines10081852"}
+- {pmid: "35952434", first: "Kwon N", journal: "Biosens Bioelectron", year: 2022, doi: "10.1016/j.bios.2022.114612"}
+- {pmid: "35881617", first: "Seo SM", journal: "PLoS One", year: 2022, doi: "10.1371/journal.pone.0272019"}
+- {pmid: "35765097", first: "Yoon S", journal: "Lab Anim Res", year: 2022, doi: "10.1186/s42826-022-00127-2"}
+- {pmid: "35635895", first: "Li H", journal: "Biomaterials", year: 2022, doi: "10.1016/j.biomaterials.2022.121580"}
+- {pmid: "35174598", first: "Wu X", journal: "Angew Chem Int Ed Engl", year: 2022, doi: "10.1002/anie.202200808"}
+- {pmid: "34580237", first: "Kim M", journal: "Biomol Ther (Seoul)", year: 2022, doi: "10.4062/biomolther.2021.120"}
+- {pmid: "34839833", first: "Yun WB", journal: "Lab Anim Res", year: 2021, doi: "10.1186/s42826-021-00107-y"}
+- {pmid: "34819930", first: "Kim K", journal: "Front Immunol", year: 2021, doi: "10.3389/fimmu.2021.715000"}
+- {pmid: "34631500", first: "Kim EJ", journal: "Toxicol Res", year: 2021, doi: "10.1007/s43188-020-00078-7"}
+- {pmid: "34358714", first: "Choi Y", journal: "Cell Mol Gastroenterol Hepatol", year: 2021, doi: "10.1016/j.jcmgh.2021.07.016"}
+- {pmid: "34330339", first: "Park SY", journal: "Lab Anim Res", year: 2021, doi: "10.1186/s42826-021-00097-x"}
+- {pmid: "34049881", first: "Hong SH", journal: "Sci Adv", year: 2021, doi: "10.1126/sciadv.abg7156"}
+- {pmid: "33833342", first: "Lee JE", journal: "Sci Rep", year: 2021, doi: "10.1038/s41598-021-87438-x"}
+- {pmid: "33596452", first: "Hwang JH", journal: "Food Chem Toxicol", year: 2021, doi: "10.1016/j.fct.2021.112064"}
+- {pmid: "33546295", first: "Lee N", journal: "Toxics", year: 2021, doi: "10.3390/toxics9020029"}
+- {pmid: "33440780", first: "Hwang JH", journal: "Int J Mol Sci", year: 2021, doi: "10.3390/ijms22020657"}
+- {pmid: "33046512", first: "Jin Y", journal: "Diabetes", year: 2021, doi: "10.2337/db19-1239"}
+- {pmid: "33292792", first: "Youn NH", journal: "Lab Anim Res", year: 2020, doi: "10.1186/s42826-020-00074-w"}
+- {pmid: "32987137", first: "Oh JH", journal: "Cancer Lett", year: 2020, doi: "10.1016/j.canlet.2020.09.017"}
+- {pmid: "32784452", first: "Hong SH", journal: "Toxics", year: 2020, doi: "10.3390/toxics8030054"}
+- {pmid: "32781017", first: "Hwang JH", journal: "Toxicol In Vitro", year: 2020, doi: "10.1016/j.tiv.2020.104962"}
+- {pmid: "32712838", first: "Park JS", journal: "Genes Genomics", year: 2020, doi: "10.1007/s13258-020-00959-z"}
+- {pmid: "32144373", first: "Lee JH", journal: "Sci Rep", year: 2020, doi: "10.1038/s41598-020-61154-4"}
+- {pmid: "31911150", first: "Hwang DB", journal: "Free Radic Biol Med", year: 2020, doi: "10.1016/j.freeradbiomed.2020.01.003"}
+- {pmid: "31817535", first: "Kim HK", journal: "Int J Mol Sci", year: 2019, doi: "10.3390/ijms20246144"}
+- {pmid: "31717694", first: "Dey P", journal: "Int J Mol Sci", year: 2019, doi: "10.3390/ijms20225622"}
+- {pmid: "31564077", first: "Jeong H", journal: "Biomol Ther (Seoul)", year: 2019, doi: "10.4062/biomolther.2019.125"}
+- {pmid: "31521198", first: "You JS", journal: "Microbiome", year: 2019, doi: "10.1186/s40168-019-0746-y"}
+- {pmid: "31371816", first: "Kim KH", journal: "Sci Rep", year: 2019, doi: "10.1038/s41598-019-47676-6"}
+- {pmid: "31341090", first: "Eom J", journal: "Proc Natl Acad Sci U S A", year: 2019, doi: "10.1073/pnas.1904480116"}
+- {pmid: "31144312", first: "Jeong H", journal: "J Pathol", year: 2019, doi: "10.1002/path.5311"}
+- {pmid: "30814639", first: "Oh JH", journal: "Sci Rep", year: 2019, doi: "10.1038/s41598-019-39574-8"}
+- {pmid: "30794612", first: "Jeong JJ", journal: "PLoS One", year: 2019, doi: "10.1371/journal.pone.0212583"}
+- {pmid: "30739427", first: "Kim M", journal: "Biomol Ther (Seoul)", year: 2019, doi: "10.4062/biomolther.2018.214"}
+- {pmid: "30565924", first: "Li X", journal: "J Am Chem Soc", year: 2019, doi: "10.1021/jacs.8b12167"}
+- {pmid: "30543897", first: "Kim S", journal: "Food Chem Toxicol", year: 2019, doi: "10.1016/j.fct.2018.12.010"}
+- {pmid: "30021675", first: "Lee DH", journal: "BMB Rep", year: 2019, doi: "10.5483/BMBRep.2019.52.3.083"}
+- {pmid: "30671119", first: "Kim JI", journal: "Lab Anim Res", year: 2018, doi: "10.5625/lar.2018.34.4.302"}
+- {pmid: "30671113", first: "Kim H", journal: "Lab Anim Res", year: 2018, doi: "10.5625/lar.2018.34.4.257"}
+- {pmid: "30671102", first: "Kim JI", journal: "Lab Anim Res", year: 2018, doi: "10.5625/lar.2018.34.4.166"}
+- {pmid: "30248341", first: "Yu S", journal: "Am J Pathol", year: 2018, doi: "10.1016/j.ajpath.2018.08.006"}
+- {pmid: "30111670", first: "Park JW", journal: "J Vet Med Sci", year: 2018, doi: "10.1292/jvms.18-0205"}
+- {pmid: "30078309", first: "Kim M", journal: "Biomol Ther (Seoul)", year: 2018, doi: "10.4062/biomolther.2018.076"}
+- {pmid: "29893927", first: "Ye DJ", journal: "Toxicol Sci", year: 2018, doi: "10.1093/toxsci/kfy134"}
+- {pmid: "29669261", first: "Oh AR", journal: "Metabolism", year: 2018, doi: "10.1016/j.metabol.2018.04.006"}
+- {pmid: "29471020", first: "Ko KY", journal: "J Pharmacol Toxicol Methods", year: 2018, doi: "10.1016/j.vascn.2018.02.007"}
+- {pmid: "29372479", first: "Jang DE", journal: "Dig Dis Sci", year: 2018, doi: "10.1007/s10620-018-4933-7"}
+- {pmid: "29232105", first: "Li X", journal: "ACS Nano", year: 2018, doi: "10.1021/acsnano.7b07809"}
+- {pmid: "28958837", first: "Hwang JH", journal: "Toxicol In Vitro", year: 2018, doi: "10.1016/j.tiv.2017.09.025"}
+- {pmid: "28822992", first: "Jeong JS", journal: "Biomol Ther (Seoul)", year: 2017, doi: "10.4062/biomolther.2017.148"}
+- {pmid: "28780157", first: "Lee M", journal: "Food Chem Toxicol", year: 2017, doi: "10.1016/j.fct.2017.08.001"}
+- {pmid: "28272457", first: "Kwon KW", journal: "Sci Rep", year: 2017, doi: "10.1038/srep44151"}
+- {pmid: "28113107", first: "Chen X", journal: "Biomaterials", year: 2017, doi: "10.1016/j.biomaterials.2017.01.020"}
+- {pmid: "27530116", first: "Kim M", journal: "Biomol Ther (Seoul)", year: 2017, doi: "10.4062/biomolther.2016.076"}
+- {pmid: "27634173", first: "Lee DH", journal: "Free Radic Biol Med", year: 2016, doi: "10.1016/j.freeradbiomed.2016.09.009"}
+- {pmid: "25800782", first: "Sousa JF", journal: "Gut", year: 2016, doi: "10.1136/gutjnl-2014-308759"}
+- {pmid: "26073039", first: "Choi E", journal: "Am J Pathol", year: 2015, doi: "10.1016/j.ajpath.2015.04.009"}
+- {pmid: "25976623", first: "Yu S", journal: "Dig Dis Sci", year: 2015, doi: "10.1007/s10620-015-3688-7"}
+- {pmid: "24725409", first: "Crawley SW", journal: "Cell", year: 2014, doi: "10.1016/j.cell.2014.01.067"}
+- {pmid: "24672653", first: "Lee K", journal: "Gut Liver", year: 2014, doi: "10.5009/gnl.2014.8.2.131"}
+- {pmid: "24534633", first: "Petersen CP", journal: "Gastroenterology", year: 2014, doi: "10.1053/j.gastro.2014.02.007"}
+- {pmid: "24488499", first: "Choi E", journal: "Gut", year: 2014, doi: "10.1136/gutjnl-2013-305964"}
+- {pmid: "23958952", first: "Lee K", journal: "Blood", year: 2013, doi: "10.1182/blood-2013-01-477505"}
+- {pmid: "23956424", first: "Cho SH", journal: "J Immunol", year: 2013, doi: "10.4049/jimmunol.1301106"}
+- {pmid: "23084584", first: "O'Neal RL", journal: "Hum Pathol", year: 2013, doi: "10.1016/j.humpath.2012.07.017"}
+- {pmid: "22773549", first: "Weis VG", journal: "Gut", year: 2013, doi: "10.1136/gutjnl-2012-302401"}
+- {pmid: "23044923", first: "Koller FL", journal: "Lab Invest", year: 2012, doi: "10.1038/labinvest.2012.141"}
+- {pmid: "22944598", first: "Sousa JF", journal: "Am J Pathol", year: 2012, doi: "10.1016/j.ajpath.2012.07.027"}
+- {pmid: "22473959", first: "Lee K", journal: "J Exp Med", year: 2012, doi: "10.1084/jem.20111470"}
+- {pmid: "22411066", first: "Nam KT", journal: "Lab Invest", year: 2012, doi: "10.1038/labinvest.2012.47"}
+- {pmid: "22198711", first: "Nam KT", journal: "Gut", year: 2012, doi: "10.1136/gutjnl-2011-301193"}
+- {pmid: "21907708", first: "Goldenring JR", journal: "Exp Cell Res", year: 2011, doi: "10.1016/j.yexcr.2011.08.017"}
+- {pmid: "21063400", first: "Goldenring JR", journal: "Br J Cancer", year: 2011, doi: "10.1038/sj.bjc.6605983"}
+- {pmid: "20398667", first: "Lee HJ", journal: "Gastroenterology", year: 2010, doi: "10.1053/j.gastro.2010.04.008"}
+- {pmid: "20197623", first: "Nam KT", journal: "J Clin Invest", year: 2010, doi: "10.1172/JCI40728"}
+- {pmid: "20368185", first: "Fiske WH", journal: "Sci Transl Med", year: 2009, doi: "10.1126/scitranslmed.3000320"}
+- {pmid: "17484876", first: "Nam KT", journal: "Gastroenterology", year: 2007, doi: "10.1053/j.gastro.2007.03.040"}
